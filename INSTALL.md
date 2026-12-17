@@ -11,6 +11,8 @@
    - **Oxide:** `oxide/config/ModernInfoPanel.json` and `oxide/lang/<locale>/ModernInfoPanel.json`
    - **Carbon:** `carbon/configs/ModernInfoPanel.json` and `carbon/lang/<locale>/ModernInfoPanel.json`
 
+Supported languages: `en`, `es`, `ru`, `la`, `zh-CN`, `de`, `fr`, `pt`.
+
 No hard dependencies are required. The `Balance` and `Points` panels light up only
 when **Economics** and **ServerRewards** respectively are installed; otherwise they
 read `0`.
@@ -118,3 +120,7 @@ The panel is removed from every player's screen automatically when the plugin un
   lower the `Font size`.
 - **Config didn't apply** — run `/mipanel reload`; check the console for a config
   error (a malformed file is replaced with defaults, and Oxide backs up the old one).
+
+## License
+
+GPL-3.0. See [LICENSE](LICENSE) for the full terms.
